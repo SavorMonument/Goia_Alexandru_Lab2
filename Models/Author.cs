@@ -10,5 +10,7 @@ namespace Goia_Alexandru_Lab2.Models
         [Display(Name = "Last name")]
         public string LastName { get; set; }
         public ICollection<Book>? Books { get; set; }
+
+        public string FullName => $"{FirstName} {LastName}";
     }
 }
