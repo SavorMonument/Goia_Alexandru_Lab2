@@ -40,42 +40,41 @@
 }
     </tbody>
 </table>
-
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Book.Title)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Book.Author)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Book.Price)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Book.PublishingDate)
-            </th>
-        </tr>
-    </thead>
-    <tbody>
-
-
-    @foreach (var item in Model.Books) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Title)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Author.FullName)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Price)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.PublishingDate)
-            </td>
-        </tr>
-    }
-    </tbody>
-</table>
+@if (Model.Books != null) {
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    @Html.DisplayNameFor(model => model.Book.Title)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Book.Author)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Book.Price)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Book.PublishingDate)
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.Books) {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Title)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Author.FullName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Price)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PublishingDate)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
