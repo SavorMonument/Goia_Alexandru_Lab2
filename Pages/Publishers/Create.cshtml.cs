@@ -1,12 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+﻿using Goia_Alexandru_Lab2.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.AspNetCore.Mvc.Rendering;
-using Goia_Alexandru_Lab2.Data;
-using Goia_Alexandru_Lab2.Models;
 
 namespace Goia_Alexandru_Lab2.Pages.Publishers
 {
@@ -34,7 +28,7 @@ namespace Goia_Alexandru_Lab2.Pages.Publishers
             {
                 return Page();
             }
-
+            Publisher.Books = new List<Book>();
             _context.Publisher.Add(Publisher);
             await _context.SaveChangesAsync();
 
