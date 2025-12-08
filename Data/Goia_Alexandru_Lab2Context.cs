@@ -14,5 +14,7 @@ namespace Goia_Alexandru_Lab2.Data
         public DbSet<Goia_Alexandru_Lab2.Models.Author> Author { get; set; } = default!;
         public DbSet<Goia_Alexandru_Lab2.Models.Category> Category { get; set; } = default!;
         public DbSet<Goia_Alexandru_Lab2.Models.BookCategory> BookCategory { get; internal set; }
+        public DbSet<Goia_Alexandru_Lab2.Models.Member> Member { get; set; } = default!;
+        public DbSet<Goia_Alexandru_Lab2.Models.Borrowing> Borrowing { get; set; } = default!;
     }
 }
